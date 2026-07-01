@@ -1,0 +1,7 @@
+requests
+slixmpp
+google.genai
+markdown-it-py
+aiohttp
+aiofiles
+protobuf
